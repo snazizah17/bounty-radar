@@ -1,0 +1,1229 @@
+/* ================================================================
+   Bounty Radar — styles.css
+   Haunted-but-classy dark theme.
+   Colour system defined on :root; no magic numbers in rules below.
+   Mobile-first: base = single column, breakpoints at 640px / 1024px.
+   ================================================================ */
+
+/* ----------------------------------------------------------------
+   1. CUSTOM PROPERTIES
+   ---------------------------------------------------------------- */
+:root {
+  /* Background scale — near-black with a faint green tint */
+  --bg:              #0b0f0d;
+  --bg-mid:          #111710;
+  --surface:         #161d14;
+  --surface-raised:  #1d2719;
+  --surface-hover:   #233020;
+
+  /* Text */
+  --text:            #e8ead6;   /* bone-white */
+  --text-muted:      #7a8a74;
+  --text-dim:        #4a5a44;
+
+  /* Accent — ectoplasm green */
+  --accent:          #5bffa0;
+  --accent-dim:      #2a7a4c;
+  --accent-glow:     rgba(91, 255, 160, 0.15);
+
+  /* Source badge colours */
+  --source-devpost:    #6c63ff;  /* purple */
+  --source-superteam: #f59e0b;   /* amber */
+  --source-makefun:   #22d3ee;   /* cyan */
+  --source-dorahacks: #f97316;   /* warm orange-red */
+  --source-gitcoin:   #22c55e;   /* green */
+
+  /* Urgency */
+  --urgency-open:     #5bffa0;   /* green — calm */
+  --urgency-soon:     #f97316;   /* orange — <7d */
+  --urgency-critical: #ef4444;   /* red — <24h */
+  --urgency-ended:    #4a5a44;   /* muted — ended */
+
+  /* Verdict badge colours */
+  --verdict-agent:    #5bffa0;
+  --verdict-free:     #f59e0b;
+  --verdict-closing:  #f97316;
+  --verdict-ended:    #4a5a44;
+  --verdict-check:    #7a8a74;
+
+  /* Borders — the Frankenstein stitched-border motif */
+  --border:           #2a3a24;
+  --border-stitch:    #3a4f33;
+
+  /* Spacing scale */
+  --space-xs:   4px;
+  --space-sm:   8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  40px;
+  --space-2xl: 64px;
+
+  /* Radii */
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg: 12px;
+
+  /* Fonts — system stack only, no external fonts */
+  --font-sans: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Animation timing */
+  --transition: 150ms ease;
+}
+
+/* ----------------------------------------------------------------
+   2. RESET
+   ---------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover, a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Screen-reader only utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ----------------------------------------------------------------
+   3. HEADER
+   ---------------------------------------------------------------- */
+.site-header {
+  background: linear-gradient(180deg, #0a1409 0%, var(--bg-mid) 100%);
+  border-bottom: 2px dashed var(--border-stitch);
+  padding: var(--space-lg) var(--space-md);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+/* -- Radar animation -- */
+.radar-wrap {
+  flex-shrink: 0;
+}
+
+.radar-disc {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #1a2e18 0%, #0b1409 100%);
+  border: 2px solid var(--accent-dim);
+  overflow: hidden;
+}
+
+.radar-ring {
+  position: absolute;
+  inset: 25%;
+  border-radius: 50%;
+  border: 1px solid rgba(91, 255, 160, 0.25);
+}
+
+/* The rotating sweep — conic-gradient on a pseudo-element */
+.radar-sweep {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 310deg,
+    rgba(91, 255, 160, 0.6) 345deg,
+    rgba(91, 255, 160, 0.9) 360deg
+  );
+  animation: radar-spin 3s linear infinite;
+  transform-origin: center;
+}
+
+.radar-blip {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 6px var(--accent);
+  animation: blip-pulse 3s ease-in-out infinite;
+}
+
+.radar-blip--1 { top: 28%; left: 65%; animation-delay: 0s; }
+.radar-blip--2 { top: 55%; left: 25%; animation-delay: 1s; }
+.radar-blip--3 { top: 20%; left: 40%; animation-delay: 2s; }
+
+@keyframes radar-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes blip-pulse {
+  0%, 100% { opacity: 0; transform: scale(0.8); }
+  50%       { opacity: 1; transform: scale(1.3); }
+}
+
+/* -- Wordmark -- */
+.header-text {
+  flex: 1;
+  min-width: 200px;
+}
+
+.site-title {
+  font-family: var(--font-sans);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+
+.title-spider {
+  margin-right: 4px;
+}
+
+.site-tagline {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.data-timestamp {
+  margin-top: var(--space-sm);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.data-timestamp.is-snapshot {
+  color: var(--urgency-ended);
+}
+
+/* ----------------------------------------------------------------
+   4. CONTROLS
+   ---------------------------------------------------------------- */
+.controls {
+  background: var(--bg-mid);
+  border-bottom: 1px dashed var(--border-stitch);
+  padding: var(--space-md);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.controls-row {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.controls-row--primary {
+  margin-bottom: var(--space-sm);
+}
+
+.search-input,
+.select-control {
+  background: var(--surface);
+  border: 1px dashed var(--border-stitch);
+  border-radius: var(--radius-md);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  padding: 7px 12px;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  min-height: 44px; /* touch target */
+}
+
+.search-input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.search-input::placeholder {
+  color: var(--text-dim);
+}
+
+.select-control {
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 28px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235bffa0' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+
+.search-input:focus-visible,
+.select-control:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+/* Select option colours (limited browser support, but set for Firefox) */
+.select-control option {
+  background: var(--surface);
+  color: var(--text);
+}
+
+/* Toggle buttons — role="switch" */
+.toggle-btn {
+  background: var(--surface);
+  border: 1px dashed var(--border-stitch);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  padding: 7px 14px;
+  transition: background var(--transition), color var(--transition),
+              border-color var(--transition), box-shadow var(--transition);
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+/* Active state — differs by BOTH colour AND border style (not colour alone) */
+.toggle-btn[aria-checked="true"] {
+  background: var(--accent-dim);
+  color: var(--accent);
+  border: 2px solid var(--accent);  /* solid + thicker, not just dashed */
+  font-weight: 600;
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+
+.toggle-btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--accent-dim);
+  color: var(--text);
+}
+
+.toggle-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.result-count {
+  max-width: 1200px;
+  margin: var(--space-sm) auto 0;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+}
+
+/* ----------------------------------------------------------------
+   5. CARD GRID
+   ---------------------------------------------------------------- */
+.card-grid {
+  max-width: 1200px;
+  margin: var(--space-lg) auto;
+  padding: 0 var(--space-md);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 640px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ----------------------------------------------------------------
+   6. CARD
+   ---------------------------------------------------------------- */
+.card {
+  background: var(--surface);
+  border: 1px dashed var(--border-stitch);    /* Frankenstein stitch motif */
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  transition: background var(--transition), border-color var(--transition),
+              transform var(--transition), box-shadow var(--transition);
+  position: relative;
+}
+
+.card:hover {
+  background: var(--surface-raised);
+  border-color: var(--accent-dim);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+/* Ended card — muted */
+.card.urgency-ended {
+  opacity: 0.55;
+  filter: saturate(0.4);
+}
+
+.card.urgency-ended:hover {
+  opacity: 0.75;
+  filter: saturate(0.6);
+}
+
+/* -- Badge row -- */
+.card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+/* Source badges */
+.badge--devpost    { background: rgba(108, 99, 255, 0.2); color: #a89fff; border: 1px solid #6c63ff44; }
+.badge--superteam  { background: rgba(245,158, 11, 0.2); color: #fcd34d; border: 1px solid #f59e0b44; }
+.badge--makefun    { background: rgba( 34,211,238, 0.2); color: #67e8f9; border: 1px solid #22d3ee44; }
+.badge--dorahacks  { background: rgba(249,115, 22, 0.2); color: #fdba74; border: 1px solid #f9731644; }
+.badge--gitcoin    { background: rgba( 34,197, 94, 0.2); color: #86efac; border: 1px solid #22c55e44; }
+
+/* Snapshot suffix — rendered in muted style within the source badge text */
+.badge-snapshot-label {
+  font-weight: 400;
+  opacity: 0.7;
+  font-size: 0.65rem;
+}
+
+/* Verdict badges */
+.verdict {
+  font-family: var(--font-sans);
+}
+.verdict--agent-friendly { background: rgba(91,255,160, 0.15); color: var(--verdict-agent); border: 1px solid rgba(91,255,160,0.3); }
+.verdict--free-entry     { background: rgba(245,158,11,  0.15); color: var(--verdict-free);  border: 1px solid rgba(245,158,11, 0.3); }
+.verdict--closing-soon   { background: rgba(249,115, 22, 0.15); color: var(--verdict-closing); border: 1px solid rgba(249,115,22, 0.3); }
+.verdict--ended          { background: rgba(74, 90, 68,  0.3);  color: var(--verdict-ended); border: 1px solid rgba(74, 90, 68, 0.4); }
+.verdict--check-terms    { background: transparent; color: var(--verdict-check); border: 1px dashed var(--text-dim); }
+
+/* -- Card title -- */
+.card-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text);
+  /* Clamp to 3 lines to keep grid uniform */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* -- Sponsor -- */
+.card-sponsor {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* -- Prize + Deadline row -- */
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-top: auto; /* push towards bottom */
+}
+
+.card-prize {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.card-prize--tba {
+  color: var(--text-dim);
+  font-weight: 400;
+}
+
+.card-deadline {
+  text-align: right;
+  min-width: 80px;
+}
+
+.card-deadline-date {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  display: block;
+}
+
+.countdown {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: block;
+}
+
+/* Countdown urgency colours */
+.card.urgency-open     .countdown { color: var(--urgency-open); }
+.card.urgency-soon     .countdown { color: var(--urgency-soon); }
+.card.urgency-critical .countdown { color: var(--urgency-critical); }
+.card.urgency-ended    .countdown { color: var(--urgency-ended); }
+.card.urgency-unknown  .countdown { color: var(--text-dim); }
+
+/* Critical pulse — suppressed by prefers-reduced-motion */
+.card.urgency-critical .countdown {
+  animation: pulse-critical 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse-critical {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+/* -- Tags -- */
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.tag {
+  font-size: 0.68rem;
+  color: var(--text-dim);
+  background: var(--bg-mid);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 2px 6px;
+  white-space: nowrap;
+}
+
+/* -- CTA -- */
+.card-cta {
+  display: inline-block;
+  margin-top: var(--space-xs);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  border: 1px solid var(--accent-dim);
+  border-radius: var(--radius-sm);
+  padding: 6px 14px;
+  text-align: center;
+  transition: background var(--transition), color var(--transition),
+              box-shadow var(--transition);
+  min-height: 44px;
+  line-height: 30px; /* pad to 44px with top/bottom padding */
+}
+
+.card-cta:hover, .card-cta:focus-visible {
+  background: var(--accent-dim);
+  color: var(--text);
+  text-decoration: none;
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+
+.card-cta:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ----------------------------------------------------------------
+   7. SKELETON CARDS
+   ---------------------------------------------------------------- */
+.card--skeleton {
+  pointer-events: none;
+  user-select: none;
+}
+
+.card--skeleton .skeleton-line {
+  background: linear-gradient(
+    90deg,
+    var(--surface-raised) 25%,
+    var(--surface-hover)  50%,
+    var(--surface-raised) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+  border-radius: var(--radius-sm);
+  height: 14px;
+  margin: 4px 0;
+}
+
+.card--skeleton .skeleton-line--title  { height: 18px; width: 85%; }
+.card--skeleton .skeleton-line--badge  { height: 20px; width: 60px; border-radius: 4px; }
+.card--skeleton .skeleton-line--meta   { height: 12px; width: 70%; }
+.card--skeleton .skeleton-line--prize  { height: 14px; width: 40%; }
+.card--skeleton .skeleton-line--cta    { height: 36px; width: 100%; margin-top: 8px; }
+
+@keyframes shimmer {
+  0%   { background-position:  200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ----------------------------------------------------------------
+   8. EMPTY STATE
+   ---------------------------------------------------------------- */
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--space-2xl) var(--space-md);
+  color: var(--text-muted);
+}
+
+.empty-state-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: var(--space-md);
+}
+
+.empty-state-message {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.empty-state-sub {
+  font-size: 0.8rem;
+  margin-top: var(--space-sm);
+  color: var(--text-dim);
+}
+
+/* ----------------------------------------------------------------
+   9. ABOUT SECTION
+   ---------------------------------------------------------------- */
+.about-section {
+  background: var(--bg-mid);
+  border-top: 2px dashed var(--border-stitch);
+  border-bottom: 1px dashed var(--border-stitch);
+  padding: var(--space-xl) var(--space-md);
+}
+
+.about-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.about-heading {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: var(--space-md);
+  letter-spacing: 0.03em;
+}
+
+.about-body {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: var(--space-sm);
+}
+
+.about-body code {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1px 5px;
+  font-family: var(--font-sans);
+  font-size: 0.8em;
+  color: var(--accent);
+}
+
+.about-honesty {
+  border-left: 3px solid var(--accent-dim);
+  padding-left: var(--space-md);
+  color: var(--text);
+}
+
+/* ----------------------------------------------------------------
+   10. FOOTER
+   ---------------------------------------------------------------- */
+.site-footer {
+  background: var(--bg);
+  border-top: 1px dashed var(--border-stitch);
+  padding: var(--space-lg) var(--space-md);
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-sources,
+.footer-meta {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  line-height: 1.8;
+}
+
+.footer-sources {
+  margin-bottom: var(--space-xs);
+}
+
+.footer-meta a,
+.footer-sources a {
+  color: var(--text-muted);
+}
+
+.footer-meta a:hover,
+.footer-sources a:hover {
+  color: var(--accent);
+}
+
+/* ----------------------------------------------------------------
+   11. RESPONSIVE ADJUSTMENTS
+   ---------------------------------------------------------------- */
+@media (min-width: 640px) {
+  .header-inner {
+    flex-wrap: nowrap;
+  }
+
+  .radar-disc {
+    width: 96px;
+    height: 96px;
+  }
+
+  .controls-row--primary {
+    flex-wrap: nowrap;
+  }
+
+  .search-input {
+    min-width: 240px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-header {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .controls {
+    padding: var(--space-md) var(--space-lg);
+  }
+
+  .card-grid {
+    padding: 0 var(--space-lg);
+    margin: var(--space-xl) auto;
+  }
+}
+
+/* ----------------------------------------------------------------
+   12. PHASE 2 FEATURES — urgency pills, card stagger, detail dialog,
+       extended filter controls, Frankenstein lab polish (R14–R16)
+   ---------------------------------------------------------------- */
+
+/* ── Urgency pills (R15) ──────────────────────────────────────── */
+.urgency-pill {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: var(--radius-sm);
+  line-height: 1.6;
+  white-space: nowrap;
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+}
+
+.urgency-pill--soon {
+  background: rgba(249, 115, 22, 0.18);
+  color: #fdba74;
+  border: 1px solid rgba(249, 115, 22, 0.4);
+}
+
+.urgency-pill--critical {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  animation: pill-flash 1.2s ease-in-out infinite;
+}
+
+@keyframes pill-flash {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.6; }
+}
+
+/* ── Card CTA row (Details + View) ──────────────────────────────── */
+.card-cta-row {
+  display: flex;
+  gap: var(--space-xs);
+  margin-top: var(--space-xs);
+  flex-wrap: wrap;
+}
+
+.card-details-btn {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--surface-raised);
+  border: 1px dashed var(--border-stitch);
+  border-radius: var(--radius-sm);
+  padding: 6px 12px;
+  cursor: pointer;
+  min-height: 44px;
+  line-height: 30px;
+  font-family: var(--font-body);
+  transition: background var(--transition), color var(--transition),
+              border-color var(--transition);
+  white-space: nowrap;
+}
+
+.card-details-btn:hover,
+.card-details-btn:focus-visible {
+  background: var(--surface-hover);
+  color: var(--text);
+  border-color: var(--accent-dim);
+  text-decoration: none;
+  outline: none;
+}
+
+.card-details-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ── Card stagger fade-in (R16) ──────────────────────────────────── */
+/* Cards animate in with a stagger driven by --card-index CSS variable.
+   The animation is a combined fade + slight upward slide.
+   Disabled entirely under prefers-reduced-motion. */
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card--entering {
+  animation: card-enter 0.35s ease both;
+  animation-delay: calc(var(--card-index, 0) * 40ms);
+}
+
+/* ── Detail panel overlay (R13) ──────────────────────────────────── */
+.detail-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow-y: auto;
+  padding: var(--space-lg) var(--space-md);
+}
+
+/* Lab specimen plate — the dialog itself */
+.detail-dialog {
+  background: var(--surface);
+  border: 2px dashed var(--border-stitch);
+  border-radius: var(--radius-lg);
+  max-width: 640px;
+  width: 100%;
+  position: relative;
+  padding: var(--space-xl) var(--space-lg);
+  box-shadow: 0 8px 48px rgba(0, 0, 0, 0.6),
+              0 0 0 1px var(--border),
+              inset 0 1px 0 rgba(91, 255, 160, 0.06);
+  animation: dialog-enter 0.22s ease both;
+  margin: auto; /* vertical centering when content fits */
+}
+
+/* Stitch corner marks — pure CSS pseudo-elements, Frankenstein motif */
+.detail-dialog::before,
+.detail-dialog::after {
+  content: '';
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-color: var(--border-stitch);
+  border-style: dashed;
+}
+.detail-dialog::before {
+  top: -1px;
+  left: -1px;
+  border-width: 2px 0 0 2px;
+  border-radius: var(--radius-md) 0 0 0;
+}
+.detail-dialog::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 2px 2px 0;
+  border-radius: 0 0 var(--radius-md) 0;
+}
+
+@keyframes dialog-enter {
+  from { opacity: 0; transform: scale(0.96) translateY(-8px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0);    }
+}
+
+.detail-close {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  background: var(--surface-raised);
+  border: 1px dashed var(--border-stitch);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.9rem;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition), color var(--transition),
+              border-color var(--transition);
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.detail-close:hover,
+.detail-close:focus-visible {
+  background: var(--surface-hover);
+  color: var(--text);
+  border-color: var(--accent-dim);
+  outline: none;
+}
+
+.detail-close:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Specimen header */
+.detail-specimen-header {
+  padding-bottom: var(--space-md);
+  margin-bottom: var(--space-md);
+  border-bottom: 1px dashed var(--border-stitch);
+}
+
+.detail-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.4;
+  margin-bottom: var(--space-xs);
+  padding-right: var(--space-xl); /* avoid overlap with close btn */
+}
+
+.detail-sponsor {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.detail-section-heading {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: var(--space-sm);
+}
+
+/* Verdict reasons */
+.detail-reasons {
+  margin-bottom: var(--space-md);
+}
+
+.detail-reasons-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detail-reasons-list li {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  padding-left: var(--space-md);
+  position: relative;
+  line-height: 1.5;
+}
+
+.detail-reasons-list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent-dim);
+}
+
+.detail-reason-override {
+  color: var(--urgency-critical) !important; /* intentional: override warning */
+  font-weight: 600;
+}
+
+/* Countdown section */
+.detail-countdown-section {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  margin-bottom: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--surface-raised);
+  border: 1px dashed var(--border-stitch);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-xs);
+}
+
+.detail-cd-label {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.detail-cd-value {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Facts table */
+.detail-facts-section {
+  margin-bottom: var(--space-md);
+}
+
+.detail-facts-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.detail-facts-table tr {
+  border-bottom: 1px solid var(--border);
+}
+
+.detail-facts-table tr:last-child {
+  border-bottom: none;
+}
+
+.detail-fact-label {
+  color: var(--text-muted);
+  padding: 7px 0 7px var(--space-sm);
+  width: 42%;
+  vertical-align: top;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+}
+
+.detail-fact-value {
+  color: var(--text);
+  padding: 7px var(--space-sm) 7px 0;
+  vertical-align: top;
+}
+
+.detail-fact-unknown {
+  color: var(--text-dim);
+  font-style: italic;
+}
+
+/* Prize section */
+.detail-prize-section,
+.detail-deadline-section,
+.detail-tags-section,
+.detail-subs-section {
+  margin-bottom: var(--space-md);
+}
+
+.detail-prize-formatted {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.detail-prize-raw {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--text-dim);
+}
+
+.detail-deadline-section p {
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.detail-subs {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* CTA */
+.detail-cta-section {
+  padding-top: var(--space-md);
+  border-top: 1px dashed var(--border-stitch);
+}
+
+.detail-cta-link {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-dim);
+  border: 1px solid var(--accent-dim);
+  border-radius: var(--radius-md);
+  padding: 10px 24px;
+  transition: background var(--transition), box-shadow var(--transition);
+  min-height: 44px;
+  line-height: 24px;
+}
+
+.detail-cta-link:hover,
+.detail-cta-link:focus-visible {
+  background: rgba(91, 255, 160, 0.25);
+  box-shadow: 0 0 12px var(--accent-glow);
+  text-decoration: none;
+  outline: none;
+}
+
+.detail-cta-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Invite-only warning */
+.detail-invite-warn {
+  margin-top: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  color: #fca5a5;
+  line-height: 1.5;
+}
+
+/* ── Extended filter controls (R14) ──────────────────────────── */
+.controls-row--selects {
+  margin-top: var(--space-xs);
+}
+
+.clear-filters-btn {
+  background: transparent;
+  border: 1px dashed var(--border-stitch);
+  border-radius: var(--radius-md);
+  color: var(--text-dim);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  padding: 7px 14px;
+  min-height: 44px;
+  white-space: nowrap;
+  transition: background var(--transition), color var(--transition),
+              border-color var(--transition);
+}
+
+.clear-filters-btn:hover {
+  background: var(--surface);
+  color: var(--text-muted);
+  border-color: var(--urgency-soon);
+}
+
+.clear-filters-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ── Hover lift and transitions (R16) ────────────────────────── */
+/* Already on .card; ensure it's smooth */
+.card {
+  /* position already set; reinforce transform origin */
+  transform-origin: center bottom;
+}
+
+/* ── Stitched patch badge style (R16) ────────────────────────── */
+/* Applied to verdict + source badges — the existing dashed border IS
+   the stitch motif. We enhance it with a subtle inset shadow for depth. */
+.badge {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* ── Skeleton elegance — softer shimmer (R16) ─────────────────── */
+/* The shimmer already exists; ensure it fades out naturally */
+.card--skeleton {
+  opacity: 0.7;
+  border-color: var(--border);
+}
+
+/* ----------------------------------------------------------------
+   13. REDUCED MOTION — disable ALL animations
+   ---------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .radar-sweep,
+  .radar-blip,
+  .card--skeleton .skeleton-line,
+  .card.urgency-critical .countdown,
+  .urgency-pill--critical,
+  .card--entering,
+  .detail-dialog {
+    animation: none;
+  }
+
+  .card,
+  .card-details-btn,
+  .detail-dialog,
+  .detail-close,
+  .detail-cta-link {
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

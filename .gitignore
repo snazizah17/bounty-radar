@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# NOTE: .kiro/ is intentionally NOT ignored.
+# The spec files, steering docs, agent config, and hooks in .kiro/ are
+# part of the Kiroween 2026 submission and must be committed.

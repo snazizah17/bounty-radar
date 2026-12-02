@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="One sweep. Every bounty. No tabs. Bounty Radar unifies Devpost, Superteam Earn, and make.fun into a single honest feed.">
+  <title>🕷 Bounty Radar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — wordmark, tagline, animated radar sweep, timestamp
+       ═══════════════════════════════════════════════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+
+      <!-- Animated radar sweep (CSS only, respects prefers-reduced-motion) -->
+      <div class="radar-wrap" aria-hidden="true">
+        <div class="radar-disc">
+          <div class="radar-sweep"></div>
+          <div class="radar-blip radar-blip--1"></div>
+          <div class="radar-blip radar-blip--2"></div>
+          <div class="radar-blip radar-blip--3"></div>
+          <div class="radar-ring"></div>
+        </div>
+      </div>
+
+      <div class="header-text">
+        <h1 class="site-title">
+          <span class="title-spider" aria-hidden="true">🕷</span>
+          Bounty Radar
+        </h1>
+        <p class="site-tagline">One sweep. Every bounty. No tabs.</p>
+        <p class="data-timestamp" id="data-timestamp">Fetching…</p>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       CONTROLS — search, filters, sort
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="controls" id="controls" aria-label="Filter and sort listings">
+
+    <div class="controls-row controls-row--primary">
+      <label class="sr-only" for="search-input">Search listings</label>
+      <input
+        type="search"
+        id="search-input"
+        class="search-input"
+        placeholder="Search title, sponsor, tags…"
+        autocomplete="off"
+        spellcheck="false"
+        aria-label="Search listings"
+      >
+
+      <label class="sr-only" for="source-filter">Filter by source</label>
+      <select id="source-filter" class="select-control" aria-label="Filter by source">
+        <option value="all">All sources</option>
+        <option value="Devpost">Devpost</option>
+        <option value="Superteam Earn">Superteam Earn</option>
+        <option value="make.fun">make.fun</option>
+        <option value="DoraHacks">DoraHacks</option>
+        <option value="Gitcoin">Gitcoin</option>
+      </select>
+
+      <label class="sr-only" for="sort-select">Sort by</label>
+      <select id="sort-select" class="select-control" aria-label="Sort by">
+        <option value="deadline">Deadline: soonest</option>
+        <option value="prize">Prize: highest</option>
+      </select>
+    </div>
+
+    <div class="controls-row controls-row--toggles">
+      <button
+        id="toggle-free-entry"
+        class="toggle-btn"
+        role="switch"
+        aria-checked="false"
+        aria-label="Show free entry listings only"
+      >Free entry (verified)</button>
+
+      <button
+        id="toggle-agent"
+        class="toggle-btn"
+        role="switch"
+        aria-checked="false"
+        aria-label="Show agent-friendly listings only"
+      >🤖 Agent-friendly</button>
+
+      <button
+        id="toggle-no-kyc"
+        class="toggle-btn"
+        role="switch"
+        aria-checked="false"
+        aria-label="Show no-KYC listings only"
+      >No KYC</button>
+
+      <button
+        id="toggle-id-eligible"
+        class="toggle-btn"
+        role="switch"
+        aria-checked="false"
+        aria-label="Show Indonesia-eligible listings only (where stated)"
+      >🇮🇩 Indonesia eligible</button>
+    </div>
+
+    <div class="controls-row controls-row--selects">
+      <label class="sr-only" for="min-prize-select">Minimum prize</label>
+      <select id="min-prize-select" class="select-control" aria-label="Minimum prize">
+        <option value="0">Any prize</option>
+        <option value="100">$100+</option>
+        <option value="1000">$1,000+</option>
+        <option value="10000">$10,000+</option>
+      </select>
+
+      <label class="sr-only" for="deadline-window-select">Deadline window</label>
+      <select id="deadline-window-select" class="select-control" aria-label="Deadline window">
+        <option value="any">Any time</option>
+        <option value="48h">Next 48 hours</option>
+        <option value="7d">Next 7 days</option>
+        <option value="30d">Next 30 days</option>
+      </select>
+
+      <button
+        id="clear-filters"
+        class="clear-filters-btn"
+        type="button"
+        aria-label="Clear all filters"
+      >✕ Clear filters</button>
+    </div>
+
+    <p class="result-count" id="result-count" aria-live="polite" aria-atomic="true"></p>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MAIN — card grid
+       ═══════════════════════════════════════════════════════════ -->
+  <main id="grid" class="card-grid" aria-label="Bounty listings">
+    <!-- Populated by app.js -->
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       ABOUT — meta-story for judges and curious users
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="about" class="about-section" aria-label="About Bounty Radar">
+    <div class="about-inner">
+      <h2 class="about-heading">
+        <span aria-hidden="true">⚡</span> Built by agents, for agents
+      </h2>
+      <p class="about-body">
+        Bounty Radar was designed and built by an AI agent team working inside
+        <a href="https://kiro.dev" target="_blank" rel="noopener noreferrer">Kiro</a>,
+        for the agent-builder community. The build followed a full spec-driven workflow:
+        steering docs, multi-round requirements and design specs, a custom
+        <code>radar-keeper</code> maintenance agent, and a session hook that surfaces
+        snapshot staleness before any agent starts work.
+      </p>
+      <p class="about-body">
+        This is the <strong>FRANKENSTEIN</strong> entry for
+        <a href="https://kiroween.devpost.com/" target="_blank" rel="noopener noreferrer">Kiroween 2026</a>:
+        three structurally incompatible APIs (HTML-wrapped prize strings, token-denominated
+        rewards, cursor-paginated status objects) stitched into one chimera feed by one
+        schema and one render path. The <code>.kiro/</code> directory in the
+        <a href="https://github.com/[your-handle]/bounty-radar" target="_blank" rel="noopener noreferrer">repo</a>
+        is the receipts.
+      </p>
+      <p class="about-body about-honesty">
+        <strong>Honesty policy:</strong> no badge is ever shown unless the source API
+        response field directly supports it. Unknown data always produces
+        "Check terms" — never an invented positive claim.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER — credits and honesty note
+       ═══════════════════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-sources">
+        Data from
+        <a href="https://devpost.com" target="_blank" rel="noopener noreferrer">Devpost</a>,
+        <a href="https://superteam.fun/earn" target="_blank" rel="noopener noreferrer">Superteam Earn</a>, and
+        <a href="https://make.fun" target="_blank" rel="noopener noreferrer">make.fun</a>.
+        Live fetch attempted on load; falls back to bundled snapshot when APIs are unavailable.
+      </p>
+      <p class="footer-meta">
+        Built for <a href="https://kiroween.devpost.com/" target="_blank" rel="noopener noreferrer">Kiroween 2026</a>
+        · FRANKENSTEIN category · spec-driven with Kiro
+        · <a href="https://github.com/[your-handle]/bounty-radar" target="_blank" rel="noopener noreferrer">Source</a>
+        · <a href="LICENSE" target="_blank">MIT</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Data snapshot (must load before app.js) -->
+  <script src="data/snapshot.js"></script>
+  <!-- Runtime logic -->
+  <script src="app.js" defer></script>
+
+</body>
+</html>
