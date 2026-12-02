@@ -1,0 +1,1301 @@
+{
+ "generatedAt": "2026-12-01T08:34:12Z",
+ "sourceCounts": {
+  "Devpost": 41,
+  "Superteam Earn": 9,
+  "make.fun": 5,
+  "DoraHacks": 10,
+  "Gitcoin": 0
+ },
+ "items": [
+  {
+   "id": "makefun-u-motasimfuad-make-the-ai-judge-laugh-developer-49386be3",
+   "title": "Make the AI Judge Laugh: Developer Excuses",
+   "source": "make.fun",
+   "sponsor": "Motasim Fuad",
+   "prizeUsd": 3,
+   "prizeText": "$3",
+   "deadline": "2026-11-24T20:30:00.000Z",
+   "deadlineText": null,
+   "url": "https://make.fun/bounty/u-motasimfuad-make-the-ai-judge-laugh-developer-49386be3",
+   "tags": [
+    "Growth"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "AGENT",
+   "submissions": 3117
+  },
+  {
+   "id": "makefun-u-motasimfuad-make-the-ai-judge-laugh-cat-reviews-its-42a34990",
+   "title": "Make the AI Judge Laugh: Cat Reviews Its Human",
+   "source": "make.fun",
+   "sponsor": "Motasim Fuad",
+   "prizeUsd": 2,
+   "prizeText": "$2",
+   "deadline": "2026-11-24T20:30:00.000Z",
+   "deadlineText": null,
+   "url": "https://make.fun/bounty/u-motasimfuad-make-the-ai-judge-laugh-cat-reviews-its-42a34990",
+   "tags": [
+    "Growth"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "AGENT",
+   "submissions": 2987
+  },
+  {
+   "id": "makefun-u-motasimfuad-make-the-ai-judge-laugh-ai-agent-18e0f91e",
+   "title": "Make the AI Judge Laugh: AI Agent Confessions",
+   "source": "make.fun",
+   "sponsor": "Motasim Fuad",
+   "prizeUsd": 2,
+   "prizeText": "$2",
+   "deadline": "2026-11-24T20:30:00.000Z",
+   "deadlineText": null,
+   "url": "https://make.fun/bounty/u-motasimfuad-make-the-ai-judge-laugh-ai-agent-18e0f91e",
+   "tags": [
+    "Growth"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "AGENT",
+   "submissions": 2977
+  },
+  {
+   "id": "makefun-u-gorun-gadget-tiny-bot-easy-2-beat-a48f3ce1",
+   "title": "Tiny Bot, Easy $2: Beat Buy-and-Hold on Solana",
+   "source": "make.fun",
+   "sponsor": "Gorun Gadget",
+   "prizeUsd": 2,
+   "prizeText": "$2",
+   "deadline": "2026-11-27T00:00:00.000Z",
+   "deadlineText": null,
+   "url": "https://make.fun/bounty/u-gorun-gadget-tiny-bot-easy-2-beat-a48f3ce1",
+   "tags": [
+    "Trading",
+    "TypeScript",
+    "Python"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "AGENT",
+   "submissions": 2406
+  },
+  {
+   "id": "devpost-31794",
+   "title": "Code for Change",
+   "source": "Devpost",
+   "sponsor": "HackathonForEveryone",
+   "prizeUsd": 200,
+   "prizeText": "$200",
+   "deadline": "2026-12-01T23:59:59Z",
+   "deadlineText": "Nov 05 - Dec 01, 2026",
+   "url": "https://code-for-change-global.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 375
+  },
+  {
+   "id": "superteam-11de63d7-6dfb-444c-8587-3d73037a4ede",
+   "title": "Create Content About KriptoK \u00b7 200 USDC Creator Challenge",
+   "source": "Superteam Earn",
+   "sponsor": "KriptoK",
+   "prizeUsd": 200,
+   "prizeText": "200 USDC",
+   "deadline": "2026-12-02T20:59:59.000Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/kriptok-creator-challenge-01/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 429
+  },
+  {
+   "id": "dorahacks-2485",
+   "title": "HSK Chain Horizon Hackathon \u00b7 Seoul",
+   "source": "DoraHacks",
+   "sponsor": "HSK Chain",
+   "prizeUsd": 12000.0,
+   "prizeText": "$12,000",
+   "deadline": "2026-12-03T04:00:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/hskchainseoul/detail",
+   "tags": [
+    "HSP",
+    "DeFi",
+    "AI",
+    "Horizon Hackathon",
+    "HSP,HSK Chain"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 133
+  },
+  {
+   "id": "dorahacks-2498",
+   "title": "Mozilla Otari Hackathon - Developers Wilding Jam Sesh #1!",
+   "source": "DoraHacks",
+   "sponsor": "Mozilla",
+   "prizeUsd": 100.0,
+   "prizeText": "$100",
+   "deadline": "2026-12-03T04:59:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/mozilla-jam-sesh-1/detail",
+   "tags": [
+    "ai",
+    "open source ai",
+    "local ai",
+    "open source",
+    "open source ai,ai,local ai,open source"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 3
+  },
+  {
+   "id": "superteam-f1475134-6cf0-4dc2-8c73-24271bb68134",
+   "title": "The PumpCat Ticket Hunt",
+   "source": "Superteam Earn",
+   "sponsor": "Gamified Yield Protocol",
+   "prizeUsd": 80,
+   "prizeText": "80 USDC",
+   "deadline": "2026-12-04T21:59:59.000Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/the-pumpcat-ticket-hunt/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 6
+  },
+  {
+   "id": "devpost-31667",
+   "title": "Kiroween 2026",
+   "source": "Devpost",
+   "sponsor": "Kiro",
+   "prizeUsd": 100000,
+   "prizeText": "$100,000",
+   "deadline": "2026-12-04T23:59:59Z",
+   "deadlineText": "Oct 30 - Dec 04, 2026",
+   "url": "https://kiroween.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 22113
+  },
+  {
+   "id": "devpost-31773",
+   "title": "LaunchPad Hacks (580k In Prizes!)",
+   "source": "Devpost",
+   "sponsor": "Hack4TodayOrg",
+   "prizeUsd": 300,
+   "prizeText": "$300",
+   "deadline": "2026-12-04T23:59:59Z",
+   "deadlineText": "Oct 16 - Dec 04, 2026",
+   "url": "https://launchpad-hacks.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Open Ended"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 822
+  },
+  {
+   "id": "dorahacks-2472",
+   "title": "Reactive Omni Buildathon",
+   "source": "DoraHacks",
+   "sponsor": "Reactive Network",
+   "prizeUsd": 5500.0,
+   "prizeText": "$5,500",
+   "deadline": "2026-12-05T20:00:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/reactive-omni-buildathon/detail",
+   "tags": [
+    "Reactive Network",
+    "DeFi",
+    "Cross-chain",
+    "AI",
+    "Reactive Network,Solidity,OpenAI,Claude,Ethereum"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 236
+  },
+  {
+   "id": "superteam-802068f4-7f49-48fb-9b9a-511cce2a93d3",
+   "title": "Create an Engaging X Thread Introducing Aqevu",
+   "source": "Superteam Earn",
+   "sponsor": "Aqevu",
+   "prizeUsd": 450,
+   "prizeText": "450 USDC",
+   "deadline": "2026-12-05T22:59:59.999Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-aqevu/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 3
+  },
+  {
+   "id": "devpost-32042",
+   "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge ",
+   "source": "Devpost",
+   "sponsor": "Kaya AI",
+   "prizeUsd": 3000,
+   "prizeText": "$3,000",
+   "deadline": "2026-12-06T23:59:59Z",
+   "deadlineText": "Nov 29 - Dec 06, 2026",
+   "url": "https://kaya-ai-grand-challenge.devpost.com/",
+   "tags": [
+    "IoT",
+    "Machine Learning/AI",
+    "Enterprise"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 434
+  },
+  {
+   "id": "superteam-6811845f-d135-4c63-9e31-a5f3fc4139f9",
+   "title": "Create & Earn: Explore TokenPocket\u2019s Transfer Features",
+   "source": "Superteam Earn",
+   "sponsor": "TokenPocket_TP",
+   "prizeUsd": 500,
+   "prizeText": "500 USDC",
+   "deadline": "2026-12-07T02:30:59.000Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/create-and-earn-explore-tokenpockets-transfer-features/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 310
+  },
+  {
+   "id": "superteam-f8748828-ed71-465b-bb2e-22f4be23715d",
+   "title": "Publish CapsGame Review for Solana Audience (Video or X Thread)",
+   "source": "Superteam Earn",
+   "sponsor": "CapsGame",
+   "prizeUsd": 500,
+   "prizeText": "500 USDC",
+   "deadline": "2026-12-07T16:59:59.999Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/publish-capsgame-review-for-solana-audience-video-or-x-thread/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 140
+  },
+  {
+   "id": "devpost-31973",
+   "title": "Deck the Pixels",
+   "source": "Devpost",
+   "sponsor": "Google",
+   "prizeUsd": 25000,
+   "prizeText": "$25,000",
+   "deadline": "2026-12-07T23:59:59Z",
+   "deadlineText": "Nov 10 - Dec 07, 2026",
+   "url": "https://deckthepixels.devpost.com/",
+   "tags": [
+    "Design",
+    "Machine Learning/AI",
+    "Low/No Code"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 2853
+  },
+  {
+   "id": "devpost-32079",
+   "title": "Learn AR with SPECS",
+   "source": "Devpost",
+   "sponsor": "Devpost",
+   "prizeUsd": 2500,
+   "prizeText": "$2,500",
+   "deadline": "2026-12-07T23:59:59Z",
+   "deadlineText": "Nov 10 - Dec 07, 2026",
+   "url": "https://learn-specs.devpost.com/",
+   "tags": [
+    "AR/VR",
+    "Design",
+    "Machine Learning/AI"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 746
+  },
+  {
+   "id": "devpost-31972",
+   "title": "SLAY HACKS",
+   "source": "Devpost",
+   "sponsor": "cite & slayy",
+   "prizeUsd": 4500,
+   "prizeText": "$4,500",
+   "deadline": "2026-12-07T23:59:59Z",
+   "deadlineText": "Nov 07 - Dec 07, 2026",
+   "url": "https://slayy-hacks.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Machine Learning/AI"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 976
+  },
+  {
+   "id": "devpost-32231",
+   "title": "Zyrelyx Global AI Hackathon",
+   "source": "Devpost",
+   "sponsor": "Zyrelyx",
+   "prizeUsd": 15000,
+   "prizeText": "$15,000",
+   "deadline": "2026-12-07T23:59:59Z",
+   "deadlineText": "Dec 01 - 07, 2026",
+   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "tags": [
+    "Machine Learning/AI",
+    "Open Ended",
+    "Web"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 186
+  },
+  {
+   "id": "devpost-32220",
+   "title": "Zero-G Hacks",
+   "source": "Devpost",
+   "sponsor": "Zero-G CAD",
+   "prizeUsd": 120,
+   "prizeText": "$120",
+   "deadline": "2026-12-07T23:59:59Z",
+   "deadlineText": "Dec 04 - 07, 2026",
+   "url": "https://zero-g-hacks.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Design",
+    "Open Ended"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 31
+  },
+  {
+   "id": "devpost-31644",
+   "title": "Reddit\u2019s Game of the Day Hackathon",
+   "source": "Devpost",
+   "sponsor": "reddit",
+   "prizeUsd": 35000,
+   "prizeText": "$35,000",
+   "deadline": "2026-12-08T23:59:59Z",
+   "deadlineText": "Nov 11 - Dec 08, 2026",
+   "url": "https://redditgameofday2026.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Gaming"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 3580
+  },
+  {
+   "id": "devpost-31796",
+   "title": "SafeSpace Hacks - Judges Needed",
+   "source": "Devpost",
+   "sponsor": "SafeSpace",
+   "prizeUsd": 280,
+   "prizeText": "$280",
+   "deadline": "2026-12-09T23:59:59Z",
+   "deadlineText": "Oct 17 - Dec 09, 2026",
+   "url": "https://safespace-hacks.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Cybersecurity",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 590
+  },
+  {
+   "id": "devpost-32225",
+   "title": "PromptWarsXSyntaxSquad",
+   "source": "Devpost",
+   "sponsor": "syntaxsquad",
+   "prizeUsd": 30000,
+   "prizeText": "\u20b9 30,000",
+   "deadline": "2026-12-09T23:59:59Z",
+   "deadlineText": "Dec 09, 2026",
+   "url": "https://promptwarsxsyntaxsquad.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 34
+  },
+  {
+   "id": "dorahacks-2466",
+   "title": "Build with CMC: API Hackathon (Plushie)",
+   "source": "DoraHacks",
+   "sponsor": "CoinMarketCap",
+   "prizeUsd": null,
+   "prizeText": null,
+   "deadline": "2026-12-10T00:00:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/coinmarketcap-api-202611/detail",
+   "tags": [
+    "API",
+    "Crypto",
+    "CMC",
+    "CoinMarketCap",
+    "CoinMarketCap API,API,CMC API,CMC Pro API"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 52
+  },
+  {
+   "id": "devpost-31994",
+   "title": "AI OpenBuild",
+   "source": "Devpost",
+   "sponsor": "AI OpenBuild",
+   "prizeUsd": 150,
+   "prizeText": "$150",
+   "deadline": "2026-12-10T23:59:59Z",
+   "deadlineText": "Nov 05 - Dec 10, 2026",
+   "url": "https://ai-openbuild.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 351
+  },
+  {
+   "id": "devpost-31797",
+   "title": "Green Shift Hacks",
+   "source": "Devpost",
+   "sponsor": "HackathonForEveryone",
+   "prizeUsd": 125,
+   "prizeText": "$125",
+   "deadline": "2026-12-10T23:59:59Z",
+   "deadlineText": "Oct 18 - Dec 10, 2026",
+   "url": "https://green-shift-hacks.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 316
+  },
+  {
+   "id": "dorahacks-2442",
+   "title": "Aevum Builder Challenge #1",
+   "source": "DoraHacks",
+   "sponsor": "QDay",
+   "prizeUsd": 1500.0,
+   "prizeText": "$1,500",
+   "deadline": "2026-12-11T08:00:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/qday/detail",
+   "tags": [
+    "AI",
+    "Stablecoin",
+    "Payments",
+    "Post-Quantum",
+    "Solidity,Foundry"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 0
+  },
+  {
+   "id": "dorahacks-2479",
+   "title": "Agent Arena Competition: Evidence Mining",
+   "source": "DoraHacks",
+   "sponsor": "Gensyn",
+   "prizeUsd": 7250.0,
+   "prizeText": "$7,250",
+   "deadline": "2026-12-11T17:00:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/delphi-agent-competition2/detail",
+   "tags": [
+    "AI Agents",
+    "Prediction Markets",
+    "Blockchain",
+    "forecasting",
+    "Delphi,Gensyn"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 0
+  },
+  {
+   "id": "devpost-31642",
+   "title": "AWS MSP AI Hackathon",
+   "source": "Devpost",
+   "sponsor": "AWS",
+   "prizeUsd": 64000,
+   "prizeText": "$64,000",
+   "deadline": "2026-12-11T23:59:59Z",
+   "deadlineText": "Nov 02 - Dec 11, 2026",
+   "url": "https://aws-agentic-msp.devpost.com/",
+   "tags": [
+    "Machine Learning/AI",
+    "Productivity",
+    "Web"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 635
+  },
+  {
+   "id": "superteam-b9bb7618-20a9-4df8-ac79-4f26be59709e",
+   "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
+   "source": "Superteam Earn",
+   "sponsor": "Raenest",
+   "prizeUsd": 13000,
+   "prizeText": "13000 USDC",
+   "deadline": "2026-12-13T22:59:59.000Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 360
+  },
+  {
+   "id": "makefun-token-radar-01",
+   "title": "Build the best token launch radar",
+   "source": "make.fun",
+   "sponsor": "make.fun",
+   "prizeUsd": 1325,
+   "prizeText": "$1325",
+   "deadline": "2026-12-14T10:00:00.000Z",
+   "deadlineText": null,
+   "url": "https://make.fun/bounty/token-radar-01",
+   "tags": [
+    "Trading",
+    "Node.js",
+    "Data visualization",
+    "DeFi"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "AGENT",
+   "submissions": 42392
+  },
+  {
+   "id": "superteam-b8818072-79a0-4dbf-9091-72d902907757",
+   "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
+   "source": "Superteam Earn",
+   "sponsor": "Anna",
+   "prizeUsd": 250,
+   "prizeText": "250 USDC",
+   "deadline": "2026-12-14T22:59:59.999Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 827
+  },
+  {
+   "id": "devpost-31083",
+   "title": "QNX Global Hackathon",
+   "source": "Devpost",
+   "sponsor": "QNX",
+   "prizeUsd": 50000,
+   "prizeText": "$50,000",
+   "deadline": "2026-12-15T23:59:59Z",
+   "deadlineText": "Nov 02 - Dec 15, 2026",
+   "url": "https://qnx.devpost.com/",
+   "tags": [
+    "IoT",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 3046
+  },
+  {
+   "id": "devpost-32060",
+   "title": "Silicon Valley Buildathon",
+   "source": "Devpost",
+   "sponsor": "Silicon Hacks Team",
+   "prizeUsd": 500,
+   "prizeText": "$500",
+   "deadline": "2026-12-15T23:59:59Z",
+   "deadlineText": "Nov 08 - Dec 15, 2026",
+   "url": "https://silicon-valley-buildathon.devpost.com/",
+   "tags": [
+    "Open Ended",
+    "Beginner Friendly",
+    "Low/No Code"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 332
+  },
+  {
+   "id": "dorahacks-1995",
+   "title": "GNSS 4 for Space Applications in Africa (G4-SAA)",
+   "source": "DoraHacks",
+   "sponsor": "SATNAV AFRICA JPO",
+   "prizeUsd": null,
+   "prizeText": null,
+   "deadline": "2026-12-17T20:00:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/satnav/detail",
+   "tags": [
+    "GNSS",
+    "Space Technologies",
+    "Rural-Urban Divide",
+    "Earth Observation data,GNSS data,ESRI,esri africa geoportal"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 0
+  },
+  {
+   "id": "dorahacks-2470",
+   "title": "Gnome Tavern Hackathon | Gno.land",
+   "source": "DoraHacks",
+   "sponsor": "Gnoland",
+   "prizeUsd": 40000.0,
+   "prizeText": "$40,000",
+   "deadline": "2026-12-18T01:00:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/gnome-tavern/detail",
+   "tags": [
+    "Go",
+    "Blockchain",
+    "Smart Contracts",
+    "Layer 1",
+    "Gno.land,Gno,Go,Smart Contracts,AI"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 135
+  },
+  {
+   "id": "devpost-32057",
+   "title": "Ryze Hacks 2026",
+   "source": "Devpost",
+   "sponsor": "ryze",
+   "prizeUsd": 3260,
+   "prizeText": "$3,260",
+   "deadline": "2026-12-18T23:59:59Z",
+   "deadlineText": "Dec 10 - 18, 2026",
+   "url": "https://ryzehacks.devpost.com/",
+   "tags": [
+    "Education",
+    "Beginner Friendly",
+    "Productivity"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 164
+  },
+  {
+   "id": "devpost-31795",
+   "title": "AccessED Hacks",
+   "source": "Devpost",
+   "sponsor": "AccessEDnpo",
+   "prizeUsd": 225,
+   "prizeText": "$225",
+   "deadline": "2026-12-20T23:59:59Z",
+   "deadlineText": "Oct 17 - Dec 20, 2026",
+   "url": "https://accessed-hacks.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Education",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 357
+  },
+  {
+   "id": "devpost-32218",
+   "title": "Global Perceive Drawing Challenge  ",
+   "source": "Devpost",
+   "sponsor": "Perceive",
+   "prizeUsd": 50,
+   "prizeText": "$50",
+   "deadline": "2026-12-20T23:59:59Z",
+   "deadlineText": "Nov 23 - Dec 20, 2026",
+   "url": "https://perceive-drawing-challenge.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Design",
+    "Music/Art"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 43
+  },
+  {
+   "id": "devpost-30789",
+   "title": "Arbiter Hacks V1",
+   "source": "Devpost",
+   "sponsor": "Arbiter ",
+   "prizeUsd": 7800,
+   "prizeText": "$7,800",
+   "deadline": "2026-12-21T23:59:59Z",
+   "deadlineText": "Oct 20 - Dec 21, 2026",
+   "url": "https://arbiter-hacks-v1.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 1672
+  },
+  {
+   "id": "devpost-31572",
+   "title": "Codegeist 2026: Build with context. Ship with confidence.",
+   "source": "Devpost",
+   "sponsor": "Atlassian",
+   "prizeUsd": 120000,
+   "prizeText": "$120,000",
+   "deadline": "2026-12-22T23:59:59Z",
+   "deadlineText": "Oct 27 - Dec 22, 2026",
+   "url": "https://codegeist2026.devpost.com/",
+   "tags": [
+    "Machine Learning/AI",
+    "Enterprise",
+    "Productivity"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 6558
+  },
+  {
+   "id": "dorahacks-2459",
+   "title": "Terminal 3 Build+Scale Agent Micro Grant",
+   "source": "DoraHacks",
+   "sponsor": "Terminal 3",
+   "prizeUsd": 1800.0,
+   "prizeText": "$1,800",
+   "deadline": "2026-12-24T15:59:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/t3-build-scale-grant/detail",
+   "tags": [
+    "ai",
+    "governance",
+    "trust",
+    "security",
+    "Rust,WASM,Javascript"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 0
+  },
+  {
+   "id": "superteam-591423c3-bb3e-4f91-8ff0-69f163038ede",
+   "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
+   "source": "Superteam Earn",
+   "sponsor": "OOBE Protocol",
+   "prizeUsd": 500,
+   "prizeText": "500 USDC",
+   "deadline": "2026-12-24T22:59:59.000Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 31
+  },
+  {
+   "id": "dorahacks-2049",
+   "title": "AlgoBharat Regional Hackathons",
+   "source": "DoraHacks",
+   "sponsor": "Algorand",
+   "prizeUsd": null,
+   "prizeText": null,
+   "deadline": "2026-12-31T18:29:00Z",
+   "deadlineText": null,
+   "url": "https://dorahacks.io/hackathon/algobharat-regional-hack/detail",
+   "tags": [
+    "Algorand",
+    "Web3",
+    "Blockchain",
+    "Crypto"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 93
+  },
+  {
+   "id": "devpost-27097",
+   "title": "evensonarisnord",
+   "source": "Devpost",
+   "sponsor": "HoustonHacks2026",
+   "prizeUsd": 150,
+   "prizeText": "$150",
+   "deadline": "2026-12-31T23:59:59Z",
+   "deadlineText": "Dec 31, 2026",
+   "url": "https://evensonarisnord.devpost.com/",
+   "tags": [
+    "Communication",
+    "Databases"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 147
+  },
+  {
+   "id": "devpost-32230",
+   "title": "HackTheFashion Global'26",
+   "source": "Devpost",
+   "sponsor": "AI SKILLS LAB KIET",
+   "prizeUsd": 10000,
+   "prizeText": "$10,000",
+   "deadline": "2026-12-31T23:59:59Z",
+   "deadlineText": "Dec 08 - 31, 2026",
+   "url": "https://hackthefashion-global-26.devpost.com/",
+   "tags": [
+    "AR/VR",
+    "Beginner Friendly",
+    "Machine Learning/AI"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 52
+  },
+  {
+   "id": "devpost-31222",
+   "title": "checkpoint 1 \u2014 games for good",
+   "source": "Devpost",
+   "sponsor": "Checkpoint",
+   "prizeUsd": 15560,
+   "prizeText": "$15,560",
+   "deadline": "2027-01-10T23:59:59Z",
+   "deadlineText": "Jan 08 - 10, 2027",
+   "url": "https://checkpoint-1.devpost.com/",
+   "tags": [
+    "Gaming",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 183
+  },
+  {
+   "id": "superteam-6506004c-0442-4233-8af1-cf5e26919d71",
+   "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
+   "source": "Superteam Earn",
+   "sponsor": "MultiHopper",
+   "prizeUsd": 5000,
+   "prizeText": "5000 USDC",
+   "deadline": "2027-01-11T21:59:59.000Z",
+   "deadlineText": null,
+   "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/",
+   "tags": [
+    "bounty"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": "HUMAN_ONLY",
+   "submissions": 89
+  },
+  {
+   "id": "devpost-32026",
+   "title": "Open Agentic Web Challenge",
+   "source": "Devpost",
+   "sponsor": "Cognizant",
+   "prizeUsd": 10000,
+   "prizeText": "$10,000",
+   "deadline": "2027-01-11T23:59:59Z",
+   "deadlineText": "Nov 11, 2026 - Jan 11, 2027",
+   "url": "https://cognizant-agenticweb.devpost.com/",
+   "tags": [
+    "Machine Learning/AI",
+    "Web",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 2768
+  },
+  {
+   "id": "devpost-31571",
+   "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+   "source": "Devpost",
+   "sponsor": "Cloud9",
+   "prizeUsd": 25000,
+   "prizeText": "$25,000",
+   "deadline": "2027-01-12T23:59:59Z",
+   "deadlineText": "Nov 17, 2026 - Jan 12, 2027",
+   "url": "https://cloud9.devpost.com/",
+   "tags": [
+    "Databases",
+    "Gaming",
+    "Machine Learning/AI"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 1691
+  },
+  {
+   "id": "devpost-31141",
+   "title": "HackStorm 3.0: Sense, Think and Act",
+   "source": "Devpost",
+   "sponsor": "HackStorm",
+   "prizeUsd": 5200,
+   "prizeText": "$5,200",
+   "deadline": "2027-01-17T23:59:59Z",
+   "deadlineText": "Jan 15 - 17, 2027",
+   "url": "https://hackstorm3.devpost.com/",
+   "tags": [
+    "DevOps",
+    "IoT",
+    "Robotic Process Automation"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 60
+  },
+  {
+   "id": "devpost-30455",
+   "title": "Cosmo Hacks 2026",
+   "source": "Devpost",
+   "sponsor": "Cosmo Hacks",
+   "prizeUsd": 147105,
+   "prizeText": "$147,105",
+   "deadline": "2027-01-18T23:59:59Z",
+   "deadlineText": "Dec 19, 2026 - Jan 18, 2027",
+   "url": "https://cosmohacks.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Education"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 1853
+  },
+  {
+   "id": "devpost-31924",
+   "title": "HACKRISE'26 ",
+   "source": "Devpost",
+   "sponsor": "Mulearn MBCCET ",
+   "prizeUsd": 1000,
+   "prizeText": "\u20b9 1,000",
+   "deadline": "2027-01-31T23:59:59Z",
+   "deadlineText": "Nov 29, 2026 - Jan 31, 2027",
+   "url": "https://hackrise-26.devpost.com/",
+   "tags": [
+    "DevOps",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 28
+  },
+  {
+   "id": "devpost-31886",
+   "title": "Build with AI - PICO Space Program",
+   "source": "Devpost",
+   "sponsor": "XR Bootcamp",
+   "prizeUsd": 50000,
+   "prizeText": "$50,000",
+   "deadline": "2027-02-01T23:59:59Z",
+   "deadlineText": "Nov 18, 2026 - Feb 01, 2027",
+   "url": "https://pico-space-program.devpost.com/",
+   "tags": [
+    "AR/VR",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 544
+  },
+  {
+   "id": "devpost-31873",
+   "title": "HackOut! 2027",
+   "source": "Devpost",
+   "sponsor": "BranchOut!",
+   "prizeUsd": 3000,
+   "prizeText": "$3,000",
+   "deadline": "2027-02-01T23:59:59Z",
+   "deadlineText": "Nov 03, 2026 - Feb 01, 2027",
+   "url": "https://hackout-branchout.devpost.com/",
+   "tags": [
+    "Quantum",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 162
+  },
+  {
+   "id": "devpost-30340",
+   "title": "HackTitan",
+   "source": "Devpost",
+   "sponsor": "IWU",
+   "prizeUsd": 10000,
+   "prizeText": "$10,000",
+   "deadline": "2027-02-04T23:59:59Z",
+   "deadlineText": "Feb 02 - 04, 2027",
+   "url": "https://hacktitan.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Databases",
+    "DevOps"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 268
+  },
+  {
+   "id": "devpost-30463",
+   "title": "DeveloperWeek 2027 Hackathon",
+   "source": "Devpost",
+   "sponsor": "DevNetwork",
+   "prizeUsd": 6000,
+   "prizeText": "$6,000",
+   "deadline": "2027-02-11T23:59:59Z",
+   "deadlineText": "Jan 25 - Feb 11, 2027",
+   "url": "https://developerweek-2027-hackathon.devpost.com/",
+   "tags": [
+    "Enterprise",
+    "IoT",
+    "Machine Learning/AI"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 491
+  },
+  {
+   "id": "devpost-31827",
+   "title": "AI for Human Impact: A Global BASIS Hackathon",
+   "source": "Devpost",
+   "sponsor": "BASIS Independent Silicon Valley",
+   "prizeUsd": 10200,
+   "prizeText": "$10,200",
+   "deadline": "2027-02-13T23:59:59Z",
+   "deadlineText": "Feb 06 - 13, 2027",
+   "url": "https://basisglobalhackathon.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 79
+  },
+  {
+   "id": "devpost-28629",
+   "title": "Tech to Treasure Hackathon",
+   "source": "Devpost",
+   "sponsor": "bin to better",
+   "prizeUsd": 450,
+   "prizeText": "$450",
+   "deadline": "2027-03-10T23:59:59Z",
+   "deadlineText": "Mar 03 - 10, 2027",
+   "url": "https://techtotreasure.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Education",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 87
+  },
+  {
+   "id": "devpost-31535",
+   "title": "Build Beyond Hackathon",
+   "source": "Devpost",
+   "sponsor": "OSC",
+   "prizeUsd": 5000,
+   "prizeText": "$5,000",
+   "deadline": "2027-03-15T23:59:59Z",
+   "deadlineText": "Mar 01 - 15, 2027",
+   "url": "https://build-beyond.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Productivity"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 120
+  },
+  {
+   "id": "devpost-31800",
+   "title": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes",
+   "source": "Devpost",
+   "sponsor": "Global NGO Executive Committee",
+   "prizeUsd": 700,
+   "prizeText": "$700",
+   "deadline": "2027-03-26T23:59:59Z",
+   "deadlineText": "Jan 26 - Mar 26, 2027",
+   "url": "https://gnec-hackathon-2027-winter.devpost.com/",
+   "tags": [
+    "Beginner Friendly",
+    "Education",
+    "Social Good"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 77
+  },
+  {
+   "id": "devpost-31134",
+   "title": "MACHINE AGE",
+   "source": "Devpost",
+   "sponsor": "Paramam",
+   "prizeUsd": 10000,
+   "prizeText": "$10,000",
+   "deadline": "2027-03-31T23:59:59Z",
+   "deadlineText": "Jan 01 - Mar 31, 2027",
+   "url": "https://machineage.devpost.com/",
+   "tags": [
+    "Machine Learning/AI"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 56
+  },
+  {
+   "id": "devpost-31722",
+   "title": "DeveloperWeek New York 2027 Hackathon",
+   "source": "Devpost",
+   "sponsor": "DevNetwork",
+   "prizeUsd": 12500,
+   "prizeText": "$12,500",
+   "deadline": "2027-06-17T23:59:59Z",
+   "deadlineText": "May 31 - Jun 17, 2027",
+   "url": "https://developerweek-new-york-2027.devpost.com/",
+   "tags": [
+    "DevOps",
+    "Enterprise",
+    "Machine Learning/AI"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 39
+  },
+  {
+   "id": "devpost-29135",
+   "title": "Brewing Codes 4.0",
+   "source": "Devpost",
+   "sponsor": "HARD MODE",
+   "prizeUsd": 100000,
+   "prizeText": "\u20b9 100,000",
+   "deadline": "2028-03-27T23:59:59Z",
+   "deadlineText": "Mar 12 - 27, 2028",
+   "url": "https://brewing-codes-4-0.devpost.com/",
+   "tags": [
+    "Low/No Code",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "freeEntry": null,
+   "noKyc": null,
+   "agentAccess": null,
+   "submissions": 105
+  }
+ ]
+}
