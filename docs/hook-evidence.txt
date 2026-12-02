@@ -1,0 +1,20 @@
+radar-keeper promptSubmit hook — evidence
+==========================================
+Agent: .kiro/agents/radar-keeper.json (custom agent "radar-keeper")
+Hook (also mirrored in .kiro/hooks/radar-keeper-staleness.json):
+  event:   promptSubmit
+  command: grep -m1 '"generatedAt"' data/snapshot.json
+
+The hook runs before the agent's first response in every radar-keeper
+session and prints the snapshot's generation timestamp into the session,
+so the agent knows how fresh its data is before it starts work.
+
+Real output of the hook command against the current snapshot
+(captured 2026-11-21, snapshot generated 2026-11-21T04:45:49Z):
+
+  $ grep -m1 '"generatedAt"' data/snapshot.json
+   "generatedAt": "2026-11-21T04:45:49Z",
+
+Note: a full in-session firing capture (session C, radar-keeper refresh
+run) is scheduled after the Kiro monthly usage limit resets on 2026-12-01;
+the hook definition and its command output above are from the live repo.
