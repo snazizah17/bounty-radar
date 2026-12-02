@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Snapshot staleness check",
+      "trigger": "UserPromptSubmit",
+      "description": "On every prompt submission, prints the snapshot generatedAt timestamp so the radar-keeper agent knows how fresh the data is before it starts work.",
+      "action": {
+        "type": "command",
+        "command": "grep -m1 '\"generatedAt\"' data/snapshot.json 2>/dev/null || echo 'snapshot not found — run python3 tools/build_snapshot.py'",
+        "timeout": 5
+      }
+    }
+  ]
+}
